@@ -1,0 +1,36 @@
+# Core dependencies
+torch>=2.0.0
+torchaudio>=2.0.0
+transformers>=4.36.0
+datasets>=2.16.0
+accelerate>=0.25.0
+evaluate>=0.4.0
+jiwer>=3.0.0
+
+# Fine-tuning
+peft>=0.7.0
+bitsandbytes>=0.41.0
+
+# Faster inference
+faster-whisper>=1.0.0
+ctranslate2>=4.0.0
+
+# Bangla text processing
+bnunicodenormalizer>=0.1.0
+
+# Audio processing
+librosa>=0.10.0
+soundfile>=0.12.0
+audioread>=3.0.0
+
+# VAD
+silero-vad>=5.0
+
+# Utilities
+pandas>=2.0.0
+numpy>=1.24.0
+tqdm>=4.65.0
+tensorboard>=2.15.0
+
+# Optional: Language model
+# kenlm>=0.1  # Install separately: pip install https://github.com/kpu/kenlm/archive/master.zip
